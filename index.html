@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171311" />
+  <meta name="description" content="Bite Motion — a little heat, a lot of feeling. Discover food made to move you." />
+  <title>Bite Motion — When food meets motion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Bite Motion home"><span class="brand-mark">B<span>✳</span></span><span class="brand-name">BITE<br><b>MOTION</b></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#menu">The menu</a><a href="#experience">The feeling</a>
+    </nav>
+    <a class="header-cta" href="#menu">Find your bite <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> FRESH OFF THE GRILL · EST. MMXXIV</p>
+        <h1 id="hero-title">WHEN FOOD<br>MEETS <em>MOTION.</em></h1>
+        <p class="hero-sub">Big flavor. No sitting still.<br>Made for the moments that move you.</p>
+        <a class="round-link" href="#menu" aria-label="Explore the menu"><span>SCROLL<br>TO TASTE</span><b>↓</b></a>
+      </div>
+      <div class="hero-art" aria-label="A delicious burger in motion">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="floating-tag tag-one">100%<br><b>GOOD MOOD</b></span>
+        <span class="floating-tag tag-two">MADE<br><b>TO MOVE</b></span>
+        <div class="hero-image-wrap"><img class="hero-image" src="/public/images/hero-food.png" alt="A juicy cheeseburger floating in a dramatic glow" /></div>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
+        <div class="hero-stamp"><span>GOOD<br>FOOD<br>GOOD<br>MOOD</span><b>✳</b></div>
+      </div>
+      <div class="hero-bottom"><span>01 — 03</span><span class="bottom-line"></span><span>TURN UP THE TASTE</span><span class="hero-location">LAHORE · EVERYWHERE</span></div>
+    </section>
+
+    <div class="marquee" aria-label="Fresh ingredients, loud flavors, good times"><div class="marquee-track"><span>FRESH INGREDIENTS</span><b>✳</b><span>LOUD FLAVORS</span><b>✳</b><span>GOOD TIMES</span><b>✳</b><span>FRESH INGREDIENTS</span><b>✳</b><span>LOUD FLAVORS</span><b>✳</b><span>GOOD TIMES</span><b>✳</b></div></div>
+
+    <section class="story section-pad" id="story">
+      <div class="section-kicker reveal"><span>01 / THE WHY</span><span>WE DON'T DO BORING</span></div>
+      <div class="story-grid">
+        <h2 class="story-heading reveal">A LITTLE<br>MORE <em>FEELING.</em></h2>
+        <div class="story-copy reveal"><p>That first bite. The extra napkin. The “okay, one more.” We make food for the moments you wish would last a little longer.</p><a class="text-link" href="#experience">Get to know us <span>↗</span></a></div>
+      </div>
+      <div class="story-strip reveal"><div class="strip-photo"><img src="/public/images/burger-card.png" alt="Freshly made double cheeseburger" loading="lazy"></div><div class="strip-note"><span class="handwritten">made with a little</span><strong>EXTRA<br>LOVE<span>✳</span></strong></div><div class="strip-stat"><span>01</span><p>Good ingredients.<br>No shortcuts.</p><span class="tiny-star">✳</span></div></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-kicker reveal"><span>02 / THE GOOD STUFF</span><span>MADE FRESH. EVERY TIME.</span></div>
+      <div class="menu-title-row reveal"><h2>MEET YOUR<br><em>NEW</em> FAVORITE.</h2><p>Craveable classics with a little extra something. Go ahead, pick your mood.</p></div>
+      <div class="food-grid">
+        <article class="food-card burger-card reveal"><div class="food-image"><span class="card-index">NO. 01 / THE CLASSIC</span><img src="/public/images/burger-card.png" alt="The Double Trouble cheeseburger" loading="lazy"><span class="food-spark">✳</span></div><div class="food-info"><div><h3>DOUBLE<br>TROUBLE</h3><p>Two smash patties. One very good idea.</p></div><div class="food-price">$12<span>.50</span><button class="add-button" aria-label="Add Double Trouble to your bag" data-item="Double Trouble">+</button></div></div></article>
+        <article class="food-card pizza-card reveal"><div class="food-image"><span class="card-index">NO. 02 / THE HOT ONE</span><img src="/public/images/pizza-card.png" alt="Hot slice of artisan pepperoni pizza" loading="lazy"><span class="food-spark">✳</span></div><div class="food-info"><div><h3>HOT<br>SLICE</h3><p>Cheese pull worth the wait. Always.</p></div><div class="food-price">$9<span>.00</span><button class="add-button" aria-label="Add Hot Slice to your bag" data-item="Hot Slice">+</button></div></div></article>
+      </div>
+      <div class="menu-foot reveal"><span>GOOD THINGS COME TO THOSE WHO ORDER.</span><a href="#order" class="text-link">See the full menu <span>↗</span></a></div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-orb"><img src="/public/images/hero-food.png" alt="Our signature burger, made for the moment" loading="lazy"></div>
+      <div class="experience-content reveal"><span class="section-label">03 / THE FEELING</span><h2>NOT JUST<br>FOOD.<br><em>A WHOLE<br>FEELING.</em></h2><p>Bring your appetite. Leave with a story. The best things in life are a little messy.</p><a class="pill-button" href="#order">MAKE A MOMENT <span>↗</span></a></div>
+      <span class="experience-side-note">BITE INTO SOMETHING GOOD — BITE INTO SOMETHING GOOD —</span>
+    </section>
+
+    <section class="order-section" id="order"><div class="order-inner reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT GREAT BITE IS CALLING</span><h2>COME HUNGRY.<br>LEAVE <em>HAPPY.</em></h2><a class="pill-button pill-dark" href="mailto:hello@bitemotion.example">LET'S GET YOU FED <span>↗</span></a><span class="order-doodle">✳</span></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">B<span>✳</span></span><span class="brand-name">BITE<br><b>MOTION</b></span></a><p>Good food moves you.</p><div class="footer-right"><span>© 2024 BITE MOTION</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
