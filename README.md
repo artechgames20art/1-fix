@@ -15,4 +15,4 @@ Then open http://localhost:8000. The page is plain HTML, CSS, and JavaScript; no
 - `index.html` — page structure and content
 - `styles.css` — responsive visual system and animations
 - `script.js` — scroll motion, reveal effects, menu toggle, and add-to-bag feedback
-- `public/images/` — generated campaign food imagery
+- `images/` — generated campaign food imagery
