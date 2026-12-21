@@ -1,18 +1,5 @@
-# Bite Motion
+# Bites! Protein Snap Shop
 
-A responsive, scroll-driven food campaign landing page built around the idea **“When food meets motion.”** Features custom generated food imagery, layered motion, reveal-on-scroll content, interactive menu cards, and mobile navigation.
+A single-file, responsive flavour-slider and local box-building preview. All page styling and interaction logic lives inline in `index.html`; the product burst, foil-pack and display-font assets load from the URLs in the brief.
 
-## Run locally
-
-```bash
-python3 -m http.server 8000 --bind 0.0.0.0
-```
-
-Then open http://localhost:8000. The page is plain HTML, CSS, and JavaScript; no build step is needed. Google Fonts are loaded from the web when available, with system sans-serif fallbacks.
-
-## Project files
-
-- `index.html` — page structure and content
-- `styles.css` — responsive visual system and animations
-- `script.js` — scroll motion, reveal effects, menu toggle, and add-to-bag feedback
-- `images/` — generated campaign food imagery
+Open `index.html` directly, or serve the repository root with any static server. This prototype is local-only: it does not charge or send anything.
